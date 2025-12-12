@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Baklawa Bites — Demo Shop</title>
+  <meta name="description" content="Baklawa Bites demo storefront: add to cart and checkout (client-side only)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-geo">
+  <header class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Baklawa Bites Home">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>Baklawa Bites</h1>
+            <span>Gold layers • Pistachio joy</span>
+          </div>
+        </a>
+
+        <nav class="navlinks" aria-label="Primary">
+          <a class="pill" href="#packages">Packages</a>
+          <a class="pill" href="#about">About</a>
+          <a class="pill" href="#faq">FAQ</a>
+          <button class="cartbtn" id="openCart" type="button" aria-haspopup="dialog" aria-controls="cartDrawer">
+            Cart <span class="badge" id="cartCount">0</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="heroGrid">
+          <div class="heroCard">
+            <div class="pad">
+              <div class="kicker"><span class="dot"></span> Small-batch • Gift-ready • Bite-sized</div>
+              <h2 class="heroTitle">Baklawa made for <em>sharing</em> — in perfect bites.</h2>
+              <p class="heroSub">
+                A modern twist on a classic: flaky layers, honey-kissed sweetness, and pistachio finish —
+                packaged in clean, premium boxes.
+              </p>
+
+              <div class="ctas">
+                <a class="btn btnPrimary" href="#packages">Shop Packages</a>
+                <a class="btn btnGhost" href="#about">How it works</a>
+              </div>
+
+              <div class="heroMeta">
+                <div class="metaItem">✨ Premium look & feel</div>
+                <div class="metaItem">💚 Pistachio-forward</div>
+                <div class="metaItem">🎁 Easy gifting</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="heroMedia">
+            <div class="mediaTile">
+              <img src="assets/img/pan_diamonds.png" alt="Baklawa tray cut into diamond pieces with pistachios" />
+              <div class="mediaLabel">Classic tray cut</div>
+            </div>
+            <div class="mediaTile">
+              <img src="assets/img/closeup_grid.png" alt="Baklawa bites close-up with pistachio topping" />
+              <div class="mediaLabel">Signature pistachio finish</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="sectionHeader">
+          <div>
+            <h2>Packages</h2>
+            <p>Choose a box size. Add to cart. Checkout (demo).</p>
+          </div>
+          <p class="small">Free shipping on orders $35+ (demo rule)</p>
+        </div>
+
+        <div class="grid">
+          <!-- 12 -->
+          <article class="card">
+            <div class="cardTop">
+              <img src="assets/img/bites_tray.png" alt="Baklawa bites arranged on a tray" />
+              <div class="ribbon">Starter</div>
+            </div>
+            <div class="cardBody">
+              <div class="priceRow">
+                <div>
+                  <div style="font-weight:800">12 Bites</div>
+                  <div class="small">Sampler Box</div>
+                </div>
+                <div class="price">$13.99</div>
+              </div>
+              <ul class="bullets">
+                <li>Perfect for first-time buyers</li>
+                <li>Gift-ready presentation</li>
+                <li>Pistachio sprinkle on top</li>
+              </ul>
+              <div class="cardActions">
+                <div class="qty" data-id="bb12">
+                  <button type="button" aria-label="Decrease">−</button>
+                  <span>0</span>
+                  <button type="button" aria-label="Increase">+</button>
+                </div>
+                <button class="add" type="button" data-add="bb12">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 24 -->
+          <article class="card">
+            <div class="cardTop">
+              <img src="assets/img/pan_diamonds.png" alt="Baklawa cut in diamonds with pistachios" />
+              <div class="ribbon">Popular</div>
+            </div>
+            <div class="cardBody">
+              <div class="priceRow">
+                <div>
+                  <div style="font-weight:800">24 Bites</div>
+                  <div class="small">Share Box</div>
+                </div>
+                <div class="price">$24.99</div>
+              </div>
+              <ul class="bullets">
+                <li>Best value for sharing</li>
+                <li>Great for small gatherings</li>
+                <li>Flaky layers, honey-kissed</li>
+              </ul>
+              <div class="cardActions">
+                <div class="qty" data-id="bb24">
+                  <button type="button" aria-label="Decrease">−</button>
+                  <span>0</span>
+                  <button type="button" aria-label="Increase">+</button>
+                </div>
+                <button class="add" type="button" data-add="bb24">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 48 -->
+          <article class="card">
+            <div class="cardTop">
+              <img src="assets/img/closeup_grid.png" alt="Baklawa bites close-up with pistachio topping" />
+              <div class="ribbon">Celebration</div>
+            </div>
+            <div class="cardBody">
+              <div class="priceRow">
+                <div>
+                  <div style="font-weight:800">48 Bites</div>
+                  <div class="small">Party / Gifting Box</div>
+                </div>
+                <div class="price">$44.99</div>
+              </div>
+              <ul class="bullets">
+                <li>Perfect for events & offices</li>
+                <li>Premium presentation</li>
+                <li>More bites, more joy</li>
+              </ul>
+              <div class="cardActions">
+                <div class="qty" data-id="bb48">
+                  <button type="button" aria-label="Decrease">−</button>
+                  <span>0</span>
+                  <button type="button" aria-label="Increase">+</button>
+                </div>
+                <button class="add" type="button" data-add="bb48">Add to cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About + FAQ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="split">
+          <div class="panel">
+            <h3>About Baklawa Bites</h3>
+            <p>
+              Baklawa Bites is a premium, bite-sized take on a classic dessert — designed to be clean to serve,
+              easy to gift, and beautiful on any table. This website is a <strong>demo storefront</strong> with a
+              functional cart and client-side checkout (no real payments).
+            </p>
+          </div>
+          <div class="panel">
+            <h3>What makes it “premium”?</h3>
+            <p>
+              Crisp layers, a balanced syrup finish, and pistachio-forward topping — plus modern packaging inspired
+              by geometric art. The gold + pistachio palette stays consistent across the brand.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="panel faq">
+          <h3 style="margin:0 0 8px">FAQ</h3>
+
+          <details>
+            <summary>Is this a real checkout?</summary>
+            <div class="answer">It’s functional for demo purposes only. It collects info and “places” an order on the page, but does not process payments.</div>
+          </details>
+
+          <details>
+            <summary>Can I customize flavors?</summary>
+            <div class="answer">For the demo, packages are fixed. In a real store, you can add options like “extra pistachio,” “chocolate drizzle,” or a mixed assortment.</div>
+          </details>
+
+          <details>
+            <summary>How do I run this website?</summary>
+            <div class="answer">Download the zip, open <strong>index.html</strong> in your browser. For best results, use a simple local server (optional), but it works as-is.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        © <span id="year"></span> Baklawa Bites • Demo site • Colors: Gold + Pistachio + Brown
+      </div>
+    </footer>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Shopping cart">
+    <div class="drawerHeader">
+      <h3>Your Cart</h3>
+      <button class="iconBtn" id="closeCart" type="button" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="drawerBody">
+      <div id="cartItems"></div>
+
+      <div class="totals" aria-label="Order totals">
+        <div class="line"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+        <div class="line"><span>Shipping</span><span id="shipping">$0.00</span></div>
+        <div class="line"><span>Tax</span><span id="tax">$0.00</span></div>
+        <div class="line grand"><span>Total</span><span id="grand">$0.00</span></div>
+      </div>
+    </div>
+
+    <div class="checkout">
+      <h4>Checkout (demo)</h4>
+      <form class="form" id="checkoutForm">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" autocomplete="name" placeholder="Your name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" autocomplete="email" placeholder="you@email.com" required />
+        </div>
+
+        <div class="field">
+          <label for="delivery">Delivery method</label>
+          <select id="delivery" name="delivery">
+            <option>Pickup (demo)</option>
+            <option>Local delivery (demo)</option>
+            <option>Ship (demo)</option>
+          </select>
+        </div>
+
+        <div class="payRow">
+          <div class="field">
+            <label for="card">Card (demo)</label>
+            <input id="card" inputmode="numeric" placeholder="4242 4242 4242 4242" />
+          </div>
+          <div class="field">
+            <label for="zip">ZIP</label>
+            <input id="zip" inputmode="numeric" placeholder="68508" />
+          </div>
+        </div>
+
+        <button class="placeOrder" id="placeOrder" type="submit">Place order</button>
+        <div class="note">Demo only — no real payment processing. Cart is stored locally in your browser.</div>
+      </form>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
